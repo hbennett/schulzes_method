@@ -1,0 +1,6 @@
+A B C
+A C B
+A B C
+A C B
+B C A
+C B A

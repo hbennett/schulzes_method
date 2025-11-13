@@ -1,0 +1,13 @@
+a e c d b
+a e c d b
+a e c d b
+a e c d b
+a e c d b
+b c d a e
+b c d a e
+b d a e c
+b d a e c
+b d a e c
+b d a e c
+c d a b e
+c d a b e

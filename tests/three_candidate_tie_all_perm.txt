@@ -1,0 +1,6 @@
+Charlie Alice Bob
+Charlie Bob Alice
+Alice Bob Charlie
+Alice Charlie Bob
+Bob Alice Charlie
+Bob Charlie Alice
