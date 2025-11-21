@@ -42,7 +42,7 @@ Usage:
 python schulzes_method.py <file_name>
 
 where <file_name> is a text file with one ranked-choice vote per line.
-Each ranked-choice vote is a space-delimeted sequence of candidate names,
+Each ranked-choice vote is a space-delimited sequence of candidate names,
 with most preferred voters coming first like:
 
 Ramanujan Lovelace Turing
@@ -65,7 +65,7 @@ def parse_file(file_name, complete_order = True):
         complete_order (bool): Whether each voter necessarily ranks each candidate.
 
     Returns:
-        (set, dict): A pair consisting of a set of candidates and a dictionary where
+        (list, dict): A pair consisting of a list of candidates and a dictionary where
             keys are ranked-choice votes and values are the number of times that they occur.
     """
 
@@ -139,7 +139,7 @@ def init_beatpath_strengths(D):
     P = np.empty((n, n), dtype=int)
 
     for i in range(n):
-        for j in range(i, n):
+        for j in range(i + 1, n):
             P[i, j] = D[i, j] - D[j, i]
             P[j, i] = -P[i, j]
 
